@@ -1,43 +1,55 @@
 
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>AppDeployment</title>
-
-    <style>
-        body {
-            background-color: #f0f4f8;
-            font-family: Arial, sans-serif;
-            text-align: center;
-            padding-top: 100px;
-        }
-
-        h1 {
-            color: #007bff;
-        }
-
-        p {
-            color: #555;
-            font-size: 18px;
-        }
-
-        .container {
-            background-color: white;
-            padding: 40px;
-            margin: auto;
-            width: 60%;
-            border-radius: 10px;
-            box-shadow: 0 0 10px #ccc;
-        }
-    </style>
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <div class="container">
-        <h1>Welcome to AppDeployment WebPage</h1>
-        <p>This is my first website hosted on GitHub.</p>
-    </div>
+    <header>
+        <h1>AppDeployment</h1>
+        <p>My First GitHub Hosted Website</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <main>
+
+        <section id="home" class="container">
+            <h2>Welcome to AppDeployment WebPage</h2>
+            <p>This is my first website hosted on GitHub.</p>
+        </section>
+
+        <section id="about" class="container">
+            <h2>About Us</h2>
+            <p>This website is created to learn web development 
+                and application deployment using GitHub.</p>
+        </section>
+
+        <section id="services" class="container">
+            <h2>Our Services</h2>
+            <p>Web Development, Application Deployment and Hosting.</p>
+        </section>
+
+        <section id="contact" class="container">
+            <h2>Contact Us</h2>
+            <p>Get in touch with us for more information.</p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 AppDeployment. All Rights Reserved.</p>
+    </footer>
 
 </body>
 </html>
